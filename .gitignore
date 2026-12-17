@@ -1,0 +1,13 @@
+.testdeps/
+teste_api.sqlite3
+**/__pycache__/
+**/*.pyc
+.uv-cache/
+.pytest_cache/
+.venv/
+**/database/
+debug.log
+.env
+entrega/
+saida_risco_atraso/
+_treino_risco.py
