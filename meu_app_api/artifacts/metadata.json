@@ -1,0 +1,215 @@
+{
+  "escolha": {
+    "modelo": "KNN",
+    "escala": "Padronização",
+    "f1_validacao": 0.8258488588901715,
+    "hiperparametros": {
+      "modelo__n_neighbors": 25
+    }
+  },
+  "comparacao": [
+    {
+      "modelo": "KNN",
+      "escala": "Original",
+      "f1_validacao": 0.8133406832475322,
+      "hiperparametros": {
+        "modelo__n_neighbors": 25
+      }
+    },
+    {
+      "modelo": "KNN",
+      "escala": "Padronização",
+      "f1_validacao": 0.8258488588901715,
+      "hiperparametros": {
+        "modelo__n_neighbors": 25
+      }
+    },
+    {
+      "modelo": "KNN",
+      "escala": "Normalização",
+      "f1_validacao": 0.8227116245824745,
+      "hiperparametros": {
+        "modelo__n_neighbors": 25
+      }
+    },
+    {
+      "modelo": "Árvore de decisão",
+      "escala": "Original",
+      "f1_validacao": 0.8222271691696358,
+      "hiperparametros": {
+        "modelo__max_depth": 7,
+        "modelo__min_samples_leaf": 25
+      }
+    },
+    {
+      "modelo": "Árvore de decisão",
+      "escala": "Padronização",
+      "f1_validacao": 0.8222271691696358,
+      "hiperparametros": {
+        "modelo__max_depth": 7,
+        "modelo__min_samples_leaf": 25
+      }
+    },
+    {
+      "modelo": "Árvore de decisão",
+      "escala": "Normalização",
+      "f1_validacao": 0.8221999288758516,
+      "hiperparametros": {
+        "modelo__max_depth": 10,
+        "modelo__min_samples_leaf": 25
+      }
+    },
+    {
+      "modelo": "Naive Bayes gaussiano",
+      "escala": "Original",
+      "f1_validacao": 0.7287436395517363,
+      "hiperparametros": {
+        "modelo__var_smoothing": 0.001
+      }
+    },
+    {
+      "modelo": "Naive Bayes gaussiano",
+      "escala": "Padronização",
+      "f1_validacao": 0.6860033738946779,
+      "hiperparametros": {
+        "modelo__var_smoothing": 1e-09
+      }
+    },
+    {
+      "modelo": "Naive Bayes gaussiano",
+      "escala": "Normalização",
+      "f1_validacao": 0.6851377768343863,
+      "hiperparametros": {
+        "modelo__var_smoothing": 1e-09
+      }
+    },
+    {
+      "modelo": "SVM (RBF)",
+      "escala": "Original",
+      "f1_validacao": 0.821951581927053,
+      "hiperparametros": {
+        "modelo__C": 1,
+        "modelo__gamma": "auto"
+      }
+    },
+    {
+      "modelo": "SVM (RBF)",
+      "escala": "Padronização",
+      "f1_validacao": 0.8135648668287031,
+      "hiperparametros": {
+        "modelo__C": 5,
+        "modelo__gamma": "scale"
+      }
+    },
+    {
+      "modelo": "SVM (RBF)",
+      "escala": "Normalização",
+      "f1_validacao": 0.7496225604670914,
+      "hiperparametros": {
+        "modelo__C": 5,
+        "modelo__gamma": "scale"
+      }
+    }
+  ],
+  "teste": {
+    "f1_macro": 0.7845388155576736,
+    "revocacao_atraso": 0.7638593204462233,
+    "acuracia": 0.7851504334523203,
+    "matriz": [
+      [
+        20552,
+        4987
+      ],
+      [
+        5546,
+        17940
+      ]
+    ]
+  },
+  "referencia": {
+    "fracao_minima": 0.25,
+    "f1_macro": 0.7299976727571426,
+    "revocacao_atraso": 0.6982883419909733,
+    "acuracia": 0.7310351861295258,
+    "matriz": [
+      [
+        19439,
+        6100
+      ],
+      [
+        7086,
+        16400
+      ]
+    ]
+  },
+  "total_elegivel": 179597,
+  "treino_disponivel": 123401,
+  "total_treino": 8000,
+  "total_teste": 49025,
+  "atrasos_treino": 4818,
+  "atrasos_teste": 23486,
+  "oferta_teste": "2014J",
+  "features": [
+    "entregas_no_prazo",
+    "entregas_atrasadas_ou_pendentes",
+    "dias_desde_inicio",
+    "peso_atividade",
+    "outros_prazos_na_semana"
+  ],
+  "classes": {
+    "0": "Estimativa de entrega no prazo",
+    "1": "Risco de atraso ou de não entrega"
+  },
+  "exemplos": {
+    "0": [
+      5,
+      0,
+      140,
+      15,
+      0
+    ],
+    "1": [
+      1,
+      4,
+      130,
+      15,
+      1
+    ]
+  },
+  "exemplo": [
+    1,
+    4,
+    130,
+    15,
+    1
+  ],
+  "limites": [
+    [
+      0.0,
+      5.0
+    ],
+    [
+      0.0,
+      11.0
+    ],
+    [
+      5.0,
+      229.0
+    ],
+    [
+      0.0,
+      30.0
+    ],
+    [
+      0.0,
+      6.0
+    ]
+  ],
+  "sklearn": "1.9.0",
+  "versao": "risco-entrega-1.0",
+  "antecedencia_dias": 7,
+  "limiar_f1_macro": 0.76,
+  "limiar_revocacao": 0.73,
+  "pipeline_sha256": "2919435a65bbb8c2b70797e86d1bea3b8329dba33079692a9101d19ef0cfc5a7",
+  "holdout_sha256": "8a7d4f6d145f57550afc98ecab5c7bf32f16acff4e5e4204868923c57bc621bc"
+}
