@@ -2,6 +2,12 @@
 
 Ao olhar a agenda da semana, o aluno precisa decidir quais atividades merecem atenção primeiro. O Organizador de Estudos reúne prazos, prioridades e feriados. Um modelo classifica o risco de atraso ou de não entrega de uma atividade que ainda está em aberto, sete dias antes do prazo. O repositório reúne a interface, a API, o notebook e os testes.
 
+## Apresentação do MVP
+
+[Assistir no YouTube](https://youtu.be/VKL4g8IfSww) · [Baixar o vídeo em MP4 (15,4 MB)](https://github.com/Alex-Jeronimo/mvp-qualidade/raw/refs/heads/main/MVP_Qualidade.mp4)
+
+Na demonstração, o Organizador de Estudos avalia dois cenários de entrega. O vídeo também mostra a chamada ao modelo, o notebook no Colab e a execução do teste de qualidade com PyTest.
+
 ## Escopo e disciplinas atendidas
 
 No campo **Disciplina**, digite o nome usado no seu curso, como Banco de Dados ou Gestão de Projetos. O painel aceita nomes de até 120 caracteres e agrupa atividades pelo nome digitado, tratando variações de acento, maiúsculas e espaços repetidos como o mesmo nome.
